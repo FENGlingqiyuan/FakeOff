@@ -1,0 +1,15 @@
+/.gradle/
+.kotlin/
+/.idea/
+/local.properties
+/**/build/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local build/debug material is not part of the public source tree.
+/keystore/
+/tools/
+/test-artifacts/
+/*.log

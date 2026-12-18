@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">息屏伪装</string>
+
+    <!-- Dashboard: hero -->
+    <string name="hero_kicker">用户主动开启  ·  随时可解除</string>
+    <string name="hero_title">息屏伪装</string>
+    <string name="hero_subtitle">让屏幕安静下来，后台照常运行。</string>
+    <string name="hero_heading">进入只属于你的黑屏</string>
+    <string name="hero_body">屏幕全黑、触摸静默、按键无反馈。后台应用不会被关闭，只有你设定的解除动作才会唤回桌面。</string>
+    <string name="start_enter">进入伪关机</string>
+    <string name="start_return">返回黑屏伪装</string>
+    <string name="start_helper_running">伪装正在运行：后台服务与黑屏前台正在守护。点击可返回黑屏。</string>
+    <string name="start_helper_missing">尚未就绪：%1$s。仍可进入，但对应能力会受限。</string>
+    <string name="start_helper_all_ready_owner">全部增强已就绪：锁任务、全静音与防返回已开启；按电源键亮屏仍保持黑屏，退出时自动恢复设置。</string>
+    <string name="start_helper_all_ready">静音与防返回已就绪；退出时自动恢复音量、响铃模式与勿扰设置。</string>
+    <string name="missing_lock_display">锁屏显示（系统需手动允许）</string>
+    <string name="missing_silence">静音增强</string>
+    <string name="missing_anti_exit">防返回</string>
+
+    <!-- Status chips -->
+    <string name="chip_silence">静音</string>
+    <string name="chip_anti_exit">防返回</string>
+    <string name="chip_shizuku">Shizuku</string>
+    <string name="status_ready">已就绪</string>
+    <string name="status_pending">待授权</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_offline">未连接</string>
+
+    <!-- Exit gestures -->
+    <string name="section_unlock_title">解除方式</string>
+    <string name="section_unlock_subtitle">至少保留一种，可同时开启多种；任一动作生效就会解除伪装。</string>
+    <string name="gesture_volume_up_title">长按音量上键</string>
+    <string name="gesture_volume_up_desc">按住约 1.2 秒后解除</string>
+    <string name="gesture_volume_down_title">长按音量下键</string>
+    <string name="gesture_volume_down_desc">按住约 1.2 秒后解除</string>
+    <string name="gesture_volume_both_title">同时长按两个音量键</string>
+    <string name="gesture_volume_both_desc">上、下键都按住约 1.2 秒后解除</string>
+    <string name="gesture_charging_title">接通电源时解除</string>
+    <string name="gesture_charging_desc">由未充电变为接通电源；原本已插电时，先拔下再插上</string>
+    <string name="gesture_taps_title">快速点击黑屏</string>
+    <string name="gesture_taps_desc">点击任意位置；相邻两次点击间隔不超过 0.8 秒</string>
+    <string name="taps_count_prompt">每次要点击几次</string>
+    <string name="taps_count_value">%1$d 次</string>
+    <string name="unlock_summary_title">当前解除方式</string>
+    <string name="unlock_summary_none">尚未设置解除方式</string>
+    <string name="gesture_volume_up_short">长按音量上键</string>
+    <string name="gesture_volume_down_short">长按音量下键</string>
+    <string name="gesture_volume_both_short">同时长按两个音量键</string>
+    <string name="gesture_charging_short">接通电源</string>
+    <string name="gesture_taps_short">快速点击黑屏 %1$d 次</string>
+    <string name="list_separator">、</string>
+    <string name="snack_keep_one">至少保留一种解除方式，否则进入后将无法退出</string>
+    <string name="return_error_title">暂时无法返回</string>
+    <string name="return_error_message">请稍后重试。</string>
+    <string name="no_gestures_title">还没有解除方式</string>
+    <string name="no_gestures_message">请至少开启一种解除动作，避免进入后无法退出。</string>
+
+    <!-- Permissions and enhancements -->
+    <string name="section_permissions_title">权限与增强</string>
+    <string name="section_permissions_subtitle">全部按需开启。Shizuku 已授权时，点对应权限可由 Shizuku 自动补全。</string>
+    <string name="miui_lock_title">锁屏显示（小米/Redmi/POCO 必开）</string>
+    <string name="miui_lock_subtitle_ack">已确认开启 · 如仍露出锁屏，请到应用权限 → 其他权限复查并把「锁屏显示」设为允许</string>
+    <string name="miui_lock_subtitle_todo">HyperOS/MIUI 默认拦截第三方锁屏显示 · 必须手动允许「锁屏显示」，否则电源键亮屏会露出系统锁屏</string>
+    <string name="dnd_title">勿扰与静音增强</string>
+    <string name="dnd_subtitle_ready">已授权 · 开启时全静音（媒体/铃声/闹钟等），退出自动恢复</string>
+    <string name="dnd_subtitle_shizuku">未授权 · 点右侧由 Shizuku 自动授权，否则铃声、闹钟可能仍会响</string>
+    <string name="dnd_subtitle_manual">未授权 · 仅媒体等部分音量可静音，铃声、闹钟可能仍会响；点右侧去开启</string>
+    <string name="anti_exit_title">后台防返回</string>
+    <string name="anti_exit_subtitle_owner">设备所有者已接管 · 黑屏时屏蔽主页、最近任务、状态栏与电源菜单</string>
+    <string name="anti_exit_subtitle_overlay">悬浮窗已授权 · 按主页或最近任务后会自动拉回黑屏</string>
+    <string name="anti_exit_subtitle_shizuku">Shizuku 守护已就绪 · 按主页或最近任务后会自动拉回黑屏</string>
+    <string name="anti_exit_subtitle_none">未授权 · 按主页或最近任务可能离开伪装；开启悬浮窗或连接 Shizuku 可解决</string>
+    <string name="shizuku_title">Shizuku 深度增强</string>
+    <string name="shizuku_subtitle_not_installed">可选增强 · 未安装 Shizuku；装好并启动后可用 shell 权限守护黑屏</string>
+    <string name="shizuku_subtitle_not_running">Shizuku 已安装但服务未运行 · 打开它启动服务后，再回来连接</string>
+    <string name="shizuku_subtitle_need_auth">Shizuku 服务运行中 · 点击授权本应用（无需 root）</string>
+    <string name="shizuku_subtitle_granting">正在通过 Shizuku 补全静音与悬浮窗权限…</string>
+    <string name="shizuku_subtitle_ready">已连接 · 自动补全静音/防返回权限，并在被切走时拉回黑屏</string>
+    <string name="owner_title">设备所有者锁任务</string>
+    <string name="owner_subtitle_on">已启用 · 伪装时屏蔽主页、最近任务、状态栏和电源菜单；退出后恢复状态栏</string>
+    <string name="owner_subtitle_can">可选最强防护 · 屏蔽主页/最近任务/状态栏/电源菜单；部分手机需先移除系统账号</string>
+    <string name="owner_subtitle_need">可选最强防护 · 需先连接并授权 Shizuku（无需 root）</string>
+    <string name="language_title">应用语言</string>
+    <string name="language_subtitle_system">跟随系统语言</string>
+    <string name="language_subtitle_english">English</string>
+    <string name="language_subtitle_chinese">简体中文</string>
+    <string name="language_dialog_title">选择应用语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">简体中文</string>
+
+    <!-- Actions -->
+    <string name="cancel">取消</string>
+    <string name="got_it">知道了</string>
+    <string name="action_open">去开启</string>
+    <string name="action_open_app">打开</string>
+    <string name="action_checking">检查中…</string>
+    <string name="action_confirmed">已确认</string>
+    <string name="action_ready">已就绪</string>
+    <string name="action_auto_grant">一键授权</string>
+    <string name="action_grant">去授权</string>
+    <string name="action_connect">连接</string>
+    <string name="action_enable">启用</string>
+    <string name="action_remove">移除</string>
+    <string name="action_learn">了解</string>
+    <string name="action_authorize">授权</string>
+    <string name="action_connected">已连接</string>
+    <string name="action_working">处理中…</string>
+    <string name="action_change">更改</string>
+
+    <!-- Notes -->
+    <string name="section_notes_title">使用须知</string>
+    <string name="section_notes_subtitle">关于能力边界，先讲清楚。</string>
+    <string name="note_display">后台应用不会被停止。屏幕保持纯黑但显示仍常亮：OLED 观感接近息屏，LCD 可能仍有极弱背光；这也是点击手势能被识别的前提。</string>
+    <string name="note_vendor_lockscreen">小米/Redmi/POCO（MIUI/HyperOS）、vivo/iQOO（OriginOS）等厂商默认会拦截第三方锁屏界面：请允许系统的「锁屏显示」权限。iQOO 还要在系统设置里关闭「锁屏呼出控制中心」以及「熄屏显示指纹图标/指纹动画」，退出后按需手动恢复。</string>
+    <string name="note_power">不开启 Shizuku 时按电源键可能露出系统锁屏；启用 Shizuku（尤其再开启设备所有者锁任务）后，亮屏会尽量保持黑屏。</string>
+    <string name="note_limits">普通应用无法拦截长按电源键强制重启、硬件断电等系统级操作；部分手机的系统界面也会优先于应用。</string>
+    <string name="note_restore">退出时会恢复进入前的音量、响铃模式与勿扰设置。启用设备所有者后，请先在本页「移除」，再卸载应用。</string>
+    <string name="footer_text">息屏伪装 %1$s  ·  不申请 root  ·  设置只保存在本机</string>
+
+    <!-- Xiaomi / MIUI guidance -->
+    <string name="miui_start_title">先开启系统「锁屏显示」权限</string>
+    <string name="miui_start_message">检测到小米/Redmi/POCO 系统。系统默认会拦截第三方应用在锁屏上方显示，所以按电源键亮屏时会先看到系统锁屏。\n\n请点「打开权限页」，在「其他权限」或「权限管理」中找到「锁屏显示」并设为允许；返回后点「我已开启，继续」。\n\n也可以手动前往：设置 → 应用设置 → 应用管理 → 息屏伪装 → 其他权限 → 锁屏显示。</string>
+    <string name="miui_action_title">开启「锁屏显示」权限</string>
+    <string name="miui_action_message">点击「打开权限页」后，在息屏伪装的权限页里找到「锁屏显示」（通常在「其他权限」中），把它设为允许。\n\n设置完成后回到本页，再点一次这一行并选择「我已开启」确认。\n\n如果进入的是应用详情页，请继续进入「权限管理 / 其他权限」查找「锁屏显示」。</string>
+    <string name="miui_permission_failed_title">无法打开权限页</string>
+    <string name="miui_permission_failed_message">请手动前往：设置 → 应用设置 → 应用管理 → 息屏伪装 → 其他权限 → 锁屏显示 → 允许。</string>
+    <string name="open_permission_page">打开权限页</string>
+    <string name="miui_i_enabled_continue">我已开启，继续</string>
+    <string name="miui_i_enabled">我已开启</string>
+
+    <!-- Start checks -->
+    <string name="start_missing_title">还有增强项未就绪</string>
+    <string name="missing_gap_dnd">勿扰授权（否则铃声、闹钟可能仍会响）</string>
+    <string name="missing_gap_anti_exit">防返回权限（否则按主页或最近任务可能露出桌面）</string>
+    <string name="start_missing_message">当前缺少：\n%1$s\n\n仍可进入伪装，但上述能力会受限。建议先取消，完成权限后再开始。</string>
+    <string name="enter_anyway">仍然进入</string>
+    <string name="start_failed_title">无法启动伪关机</string>
+    <string name="start_failed_message">没有可用的解除方式，或系统拒绝了后台服务启动。请检查设置后重试。</string>
+
+    <!-- Permission help -->
+    <string name="settings_dnd_guide">请手动前往：设置 → 通知 → 勿扰权限，允许「息屏伪装」。</string>
+    <string name="cannot_open_settings_title">无法打开设置</string>
+    <string name="settings_overlay_guide">请手动前往：设置 → 应用 → 特殊应用权限 → 显示在其他应用上层，允许「息屏伪装」。</string>
+    <string name="shizuku_denied_title">未获得 Shizuku 授权</string>
+    <string name="shizuku_denied_message">没有授权时仍可使用基础模式。你可以随时点击 Shizuku 这一行重新申请。</string>
+    <string name="shizuku_request_failed_title">无法请求 Shizuku 授权</string>
+    <string name="shizuku_retry_hint">请打开 Shizuku 重试。</string>
+    <string name="shizuku_not_authorized">Shizuku 尚未授权</string>
+    <string name="shizuku_grants_all">Shizuku 已补全静音与悬浮窗权限</string>
+    <string name="shizuku_grants_partial">已补全部分权限，其余请点对应行手动开启</string>
+    <string name="shizuku_grants_failed_title">未能自动补全权限</string>
+    <string name="shizuku_grants_failed_message">Shizuku 已授权，但系统没有接受自动授权。请点「勿扰与静音增强」和「后台防返回」分别手动开启。\n\n返回信息：%1$s</string>
+    <string name="install_shizuku_title">安装 Shizuku（可选）</string>
+    <string name="install_shizuku_message">Shizuku 是一个开源的非 root 增强工具，本应用用它补全静音/悬浮窗权限并守护黑屏。\n\n1. 从官方渠道安装 Shizuku\n2. 按 Shizuku 内的指引启动服务（无线调试或连接电脑）\n3. 回到本页，点击「Shizuku 深度增强」授权（显示包名 moe.shizuku.privileged.api）\n\n不安装也能使用基础伪关机，只是自动防返回和亮屏保持黑屏的能力会弱一些。</string>
+    <string name="open_official_site">打开官网</string>
+    <string name="shizuku_not_running_title">Shizuku 服务未运行</string>
+    <string name="shizuku_not_running_message">Shizuku 已安装，但它的后台服务没有启动。请打开 Shizuku，按界面提示通过无线调试或连接电脑启动服务。\n\n注意：手机每次重启后通常都要重新启动 Shizuku。启动后回到本页即可看到「授权」。</string>
+    <string name="shizuku_open">打开 Shizuku</string>
+    <string name="shizuku_cannot_open_title">无法打开 Shizuku</string>
+    <string name="shizuku_open_manually">请从桌面或系统设置中手动打开 Shizuku。</string>
+    <string name="shizuku_start_manually">请手动启动 Shizuku。</string>
+    <string name="shizuku_website_title">Shizuku 官网</string>
+    <string name="shizuku_website_message">请在浏览器打开 https://shizuku.rikka.app/guide/setup/</string>
+    <string name="shizuku_browser_failed_title">无法打开浏览器</string>
+
+    <!-- Device owner -->
+    <string name="owner_exit_first_title">请先解除伪装</string>
+    <string name="owner_exit_first_message">伪装运行期间不能移除设备所有者。请先用解除动作退出，再回来移除。</string>
+    <string name="owner_remove_title">移除设备所有者？</string>
+    <string name="owner_remove_message">将解除锁任务增强并恢复状态栏，不会清除你的解除方式设置，也不会删除其他应用或数据。\n\n移除后仍可继续使用基础模式与 Shizuku 增强。</string>
+    <string name="owner_need_shizuku_title">需要先连接 Shizuku</string>
+    <string name="owner_need_shizuku_message">启用设备所有者需要使用 Shizuku 的 shell 权限，本应用不会申请 root。请先在上方授权 Shizuku，再回来点这里。</string>
+    <string name="owner_enable_title">启用设备所有者锁任务？</string>
+    <string name="owner_enable_message">将把「息屏伪装」设为设备所有者，让它在伪装期间屏蔽主页、最近任务、状态栏和电源菜单（全局操作），进一步防止退出。\n\n• 不需要 root，不会清除数据\n• 启用后直接卸载可能被系统拒绝，请先回到本页点「移除」\n• 部分手机已有系统账号时会拒绝设置；失败不影响普通 Shizuku 增强\n\n确认启用？</string>
+    <string name="owner_enabled_title">设备所有者锁任务已启用</string>
+    <string name="owner_enabled_message">以后进入伪关机时，会自动屏蔽主页、最近任务、状态栏和电源菜单（全局操作）；解除后会恢复状态栏。\n\n卸载本应用前，请先回到本页把「设备所有者锁任务」移除。</string>
+    <string name="owner_enable_failed_title">未能启用设备所有者</string>
+    <string name="owner_enable_failed_message">系统返回：\n%1$s\n\n本版已优先使用独立的 dpm 命令，并保留 cmd 兜底。\n若系统提示已有账号：移除系统账号后再试；若仍提示 onCommand block shell：重启手机和 Shizuku 后重试，或用电脑 ADB 执行 dpm set-device-owner。\n\n不启用也没关系，Shizuku 增强仍可使用。</string>
+    <string name="owner_removed_snack">已移除设备所有者，状态栏与锁任务限制已恢复</string>
+    <string name="owner_remove_failed_title">移除失败</string>
+    <string name="owner_remove_failed_message">系统没有允许本应用直接移除设备所有者。请确认当前不在伪装状态，然后重启应用再试；若仍失败，可在系统设置中搜索「设备管理应用」查看，或通过电脑 ADB 处理。</string>
+
+    <!-- Exit reasons and notifications -->
+    <string name="unlocked_toast">已解除伪关机 · %1$s</string>
+    <string name="exit_tap">快速点击黑屏</string>
+    <string name="exit_volume_up">长按音量上键</string>
+    <string name="exit_volume_down">长按音量下键</string>
+    <string name="exit_volume_both">同时长按两个音量键</string>
+    <string name="exit_charging">接通电源</string>
+    <string name="exit_service_stopped">后台服务已结束</string>
+    <string name="exit_start_failed">启动失败，已自动恢复</string>
+    <string name="exit_unknown">已解除</string>
+    <string name="guard_channel_name">伪装运行状态（静默）</string>
+    <string name="guard_channel_desc">仅在用户开启伪关机期间显示，不会发出声音或振动</string>
+    <string name="guard_notification_title">息屏伪装运行中</string>
+    <string name="guard_notification_text">正在保持黑屏，后台服务继续运行</string>
+
+    <!-- Shizuku technical errors -->
+    <string name="shizuku_err_not_ready">Shizuku 尚未连接或未授权</string>
+    <string name="shizuku_err_process">无法创建 Shizuku 进程</string>
+    <string name="shizuku_err_exec">Shizuku 执行失败: %1$s: %2$s</string>
+    <string name="shizuku_err_timeout">命令执行超时</string>
+    <string name="shizuku_result_already_owner">已是设备所有者</string>
+    <string name="shizuku_result_owner_set">设备所有者设置成功</string>
+    <string name="shizuku_attempts_header">尝试的命令：\n%1$s</string>
+</resources>

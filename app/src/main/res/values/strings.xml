@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fake Off</string>
+
+    <!-- Dashboard: hero -->
+    <string name="hero_kicker">User-initiated  ·  Exit whenever you choose</string>
+    <string name="hero_title">Fake Off</string>
+    <string name="hero_subtitle">Quiet the screen. Keep the apps running.</string>
+    <string name="hero_heading">Enter your private blackout</string>
+    <string name="hero_body">A pure black screen that ignores touches and key presses. Background apps keep running; only your chosen exit gestures bring the dashboard back.</string>
+    <string name="start_enter">Enter fake-off</string>
+    <string name="start_return">Return to blackout</string>
+    <string name="start_helper_running">Fake-off is active: the guard service is keeping the blackout up. Tap to return to the black screen.</string>
+    <string name="start_helper_missing">Not ready: %1$s. You can still enter, but those features will be limited.</string>
+    <string name="start_helper_all_ready_owner">All enhancements ready: lock task, total silence and anti-exit are on. Power-button wake stays black; settings restore on exit.</string>
+    <string name="start_helper_all_ready">Silence and anti-exit are ready. Volume, ringer mode and DND restore on exit.</string>
+    <string name="missing_lock_display">Lock screen display (manual permission needed)</string>
+    <string name="missing_silence">Silence enhancement</string>
+    <string name="missing_anti_exit">Anti-exit protection</string>
+
+    <!-- Status chips -->
+    <string name="chip_silence">Silence</string>
+    <string name="chip_anti_exit">Guard</string>
+    <string name="chip_shizuku">Shizuku</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_connected">On</string>
+    <string name="status_offline">Off</string>
+
+    <!-- Exit gestures -->
+    <string name="section_unlock_title">Exit gestures</string>
+    <string name="section_unlock_subtitle">Keep at least one enabled. You can enable several; any matching action exits fake-off.</string>
+    <string name="gesture_volume_up_title">Hold Volume Up</string>
+    <string name="gesture_volume_up_desc">Hold for about 1.2 seconds to exit</string>
+    <string name="gesture_volume_down_title">Hold Volume Down</string>
+    <string name="gesture_volume_down_desc">Hold for about 1.2 seconds to exit</string>
+    <string name="gesture_volume_both_title">Hold both volume keys</string>
+    <string name="gesture_volume_both_desc">Hold Volume Up and Down together for about 1.2 seconds</string>
+    <string name="gesture_charging_title">Unlock when power connects</string>
+    <string name="gesture_charging_desc">Exit when charging starts. If already plugged in, unplug and reconnect.</string>
+    <string name="gesture_taps_title">Tap the black screen repeatedly</string>
+    <string name="gesture_taps_desc">Tap anywhere; each tap must be within 0.8 seconds of the previous one</string>
+    <string name="taps_count_prompt">Taps needed</string>
+    <string name="taps_count_value">%1$d times</string>
+    <string name="unlock_summary_title">Current exit gestures</string>
+    <string name="unlock_summary_none">No exit gesture configured</string>
+    <string name="gesture_volume_up_short">Hold Volume Up</string>
+    <string name="gesture_volume_down_short">Hold Volume Down</string>
+    <string name="gesture_volume_both_short">Hold both volume keys</string>
+    <string name="gesture_charging_short">Connect power</string>
+    <string name="gesture_taps_short">Tap %1$d times</string>
+    <string name="list_separator">, </string>
+    <string name="snack_keep_one">Keep at least one exit gesture, or you won\'t be able to leave fake-off</string>
+    <string name="return_error_title">Can\'t return right now</string>
+    <string name="return_error_message">Please try again in a moment.</string>
+    <string name="no_gestures_title">No exit gesture yet</string>
+    <string name="no_gestures_message">Enable at least one exit gesture so you can leave fake-off.</string>
+
+    <!-- Permissions and enhancements -->
+    <string name="section_permissions_title">Permissions &amp; enhancements</string>
+    <string name="section_permissions_subtitle">Everything is optional. Once Shizuku is authorized, tap a permission to let Shizuku fill it in.</string>
+    <string name="miui_lock_title">Show on lock screen (Xiaomi/Redmi/POCO)</string>
+    <string name="miui_lock_subtitle_ack">Confirmed · If the lock screen still appears, check App permissions → Other permissions → Show on lock screen and allow it</string>
+    <string name="miui_lock_subtitle_todo">MIUI/HyperOS blocks third-party lock-screen windows by default · Allow “Show on lock screen” manually, or power-button wake will show the system lock screen</string>
+    <string name="dnd_title">Do Not Disturb &amp; silence</string>
+    <string name="dnd_subtitle_ready">Granted · Total silence while active (media, ringtone, alarms and more); restores on exit</string>
+    <string name="dnd_subtitle_shizuku">Not granted · Tap Auto-grant to let Shizuku enable it; ringtones and alarms may otherwise sound</string>
+    <string name="dnd_subtitle_manual">Not granted · Only some streams can be muted; ringtones and alarms may still sound. Tap to open settings.</string>
+    <string name="anti_exit_title">Anti-exit protection</string>
+    <string name="anti_exit_subtitle_owner">Device owner is active · Blocks Home, Recents, status bar and power menu while black</string>
+    <string name="anti_exit_subtitle_overlay">Overlay permission granted · Home or Recents brings the blackout back automatically</string>
+    <string name="anti_exit_subtitle_shizuku">Shizuku guard is ready · Home or Recents brings the blackout back automatically</string>
+    <string name="anti_exit_subtitle_none">Not granted · Home or Recents may leave fake-off. Grant overlay or connect Shizuku to fix.</string>
+    <string name="shizuku_title">Shizuku enhancements</string>
+    <string name="shizuku_subtitle_not_installed">Optional · Shizuku is not installed. Install and start it for shell-level guarding.</string>
+    <string name="shizuku_subtitle_not_running">Shizuku is installed but its service is not running · Open it, start the service, then come back</string>
+    <string name="shizuku_subtitle_need_auth">Shizuku service is running · Tap to authorize this app (no root required)</string>
+    <string name="shizuku_subtitle_granting">Asking Shizuku to fill in DND and overlay permissions…</string>
+    <string name="shizuku_subtitle_ready">Connected · Fills in silence and anti-exit permissions; brings blackout back when interrupted</string>
+    <string name="owner_title">Device owner lock task</string>
+    <string name="owner_subtitle_on">Enabled · Blocks Home, Recents, status bar and power menu while black; restores status bar on exit</string>
+    <string name="owner_subtitle_can">Optional strongest guard · Blocks Home/Recents/status bar/power menu; some phones need accounts removed first</string>
+    <string name="owner_subtitle_need">Optional strongest guard · Connect and authorize Shizuku first (no root required)</string>
+    <string name="language_title">App language</string>
+    <string name="language_subtitle_system">Following system language</string>
+    <string name="language_subtitle_english">English</string>
+    <string name="language_subtitle_chinese">简体中文</string>
+    <string name="language_dialog_title">Choose app language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">简体中文</string>
+
+    <!-- Actions -->
+    <string name="cancel">Cancel</string>
+    <string name="got_it">Got it</string>
+    <string name="action_open">Open</string>
+    <string name="action_open_app">Open</string>
+    <string name="action_checking">Checking…</string>
+    <string name="action_confirmed">Confirmed</string>
+    <string name="action_ready">Ready</string>
+    <string name="action_auto_grant">Auto-grant</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_learn">Learn</string>
+    <string name="action_authorize">Authorize</string>
+    <string name="action_connected">Connected</string>
+    <string name="action_working">Working…</string>
+    <string name="action_change">Change</string>
+
+    <!-- Notes -->
+    <string name="section_notes_title">Things to know</string>
+    <string name="section_notes_subtitle">The limits, stated plainly.</string>
+    <string name="note_display">Background apps are not stopped. The display stays on with brightness 0 and a pure black screen: this looks close to off on OLED, while LCD may still show faint backlight. Keeping it on is what lets touch gestures work.</string>
+    <string name="note_vendor_lockscreen">Xiaomi/Redmi/POCO (MIUI/HyperOS) and vivo/iQOO (OriginOS) block third-party lock-screen windows by default: allow the vendor\'s “Show on lock screen” permission. On iQOO, also disable “Open Control Center from the lock screen” and the off-screen fingerprint icon/animation manually; re-enable them after fake-off if desired.</string>
+    <string name="note_power">Without Shizuku, pressing Power may reveal the system lock screen. With Shizuku (especially with Device owner lock task), wake should stay black.</string>
+    <string name="note_limits">A normal app cannot block a forced reboot by holding Power, hardware power-off, or every vendor system surface.</string>
+    <string name="note_restore">On exit, volume, ringer mode and DND return to their prior values. If Device owner is enabled, tap “Remove” here before uninstalling.</string>
+    <string name="footer_text">Fake Off %1$s  ·  No root  ·  Settings stay on this device</string>
+
+    <!-- Xiaomi / MIUI guidance -->
+    <string name="miui_start_title">Allow “Show on lock screen” first</string>
+    <string name="miui_start_message">This looks like a Xiaomi/Redmi/POCO system. MIUI/HyperOS blocks third-party apps from showing over the lock screen by default, so pressing Power wakes to the system lock screen first.\n\nTap “Open permission page” and allow “Show on lock screen” under Other permissions or Permission manager. When you return, tap “I\'ve enabled it, continue”.\n\nOr go manually: Settings → Apps → App management → Fake Off → Other permissions → Show on lock screen.</string>
+    <string name="miui_action_title">Enable “Show on lock screen”</string>
+    <string name="miui_action_message">Tap “Open permission page”, then find “Show on lock screen” (usually under Other permissions) and allow it.\n\nWhen finished, come back here and tap this row again, then choose “I\'ve enabled it”.\n\nIf the app details page opens, continue to Permission manager / Other permissions and look for “Show on lock screen”.</string>
+    <string name="miui_permission_failed_title">Can\'t open the permission page</string>
+    <string name="miui_permission_failed_message">Go manually: Settings → Apps → App management → Fake Off → Other permissions → Show on lock screen → Allow.</string>
+    <string name="open_permission_page">Open permission page</string>
+    <string name="miui_i_enabled_continue">I\'ve enabled it, continue</string>
+    <string name="miui_i_enabled">I\'ve enabled it</string>
+
+    <!-- Start checks -->
+    <string name="start_missing_title">Some enhancements are not ready</string>
+    <string name="missing_gap_dnd">DND access (ringtones and alarms may still sound)</string>
+    <string name="missing_gap_anti_exit">Anti-exit permission (Home or Recents may reveal the desktop)</string>
+    <string name="start_missing_message">Missing:\n%1$s\n\nYou can still enter fake-off, but those features will be limited. We recommend cancelling and completing the permissions first.</string>
+    <string name="enter_anyway">Enter anyway</string>
+    <string name="start_failed_title">Can\'t start fake-off</string>
+    <string name="start_failed_message">No exit gesture is available, or Android refused to start the guard service. Check settings and try again.</string>
+
+    <!-- Permission help -->
+    <string name="settings_dnd_guide">Go manually: Settings → Notifications → DND access → allow Fake Off.</string>
+    <string name="cannot_open_settings_title">Can\'t open settings</string>
+    <string name="settings_overlay_guide">Go manually: Settings → Apps → Special app access → Display over other apps → allow Fake Off.</string>
+    <string name="shizuku_denied_title">Shizuku was not authorized</string>
+    <string name="shizuku_denied_message">Basic mode still works without it. You can tap the Shizuku row again to request permission.</string>
+    <string name="shizuku_request_failed_title">Can\'t request Shizuku permission</string>
+    <string name="shizuku_retry_hint">Please open Shizuku and try again.</string>
+    <string name="shizuku_not_authorized">Shizuku is not authorized yet</string>
+    <string name="shizuku_grants_all">Shizuku filled in the DND and overlay permissions</string>
+    <string name="shizuku_grants_partial">Some permissions were filled in. Tap the remaining rows to enable them manually.</string>
+    <string name="shizuku_grants_failed_title">Couldn\'t fill in permissions automatically</string>
+    <string name="shizuku_grants_failed_message">Shizuku is authorized, but the system did not accept the automatic grants. Tap “Do Not Disturb &amp; silence” and “Anti-exit protection” to enable them manually.\n\nResponse:\n%1$s</string>
+    <string name="install_shizuku_title">Install Shizuku (optional)</string>
+    <string name="install_shizuku_message">Shizuku is an open-source, non-root enhancement tool. This app uses it to fill in DND/overlay permissions and guard the blackout.\n\n1. Install Shizuku from its official source\n2. Start its service following Shizuku\'s own instructions (wireless debugging or a computer)\n3. Come back, tap “Shizuku enhancements” to authorize (package: moe.shizuku.privileged.api)\n\nBasic fake-off works without it; automatic anti-exit and power-button wake protection will be weaker.</string>
+    <string name="open_official_site">Open website</string>
+    <string name="shizuku_not_running_title">Shizuku service is not running</string>
+    <string name="shizuku_not_running_message">Shizuku is installed, but its background service is not running. Open Shizuku and start the service using its wireless debugging or computer instructions.\n\nNote: Shizuku usually has to be started again after every phone reboot. Once started, come back here and you will see “Authorize”.</string>
+    <string name="shizuku_open">Open Shizuku</string>
+    <string name="shizuku_cannot_open_title">Can\'t open Shizuku</string>
+    <string name="shizuku_open_manually">Open Shizuku from your home screen or system settings.</string>
+    <string name="shizuku_start_manually">Start Shizuku manually.</string>
+    <string name="shizuku_website_title">Shizuku website</string>
+    <string name="shizuku_website_message">Open this address in your browser: https://shizuku.rikka.app/guide/setup/</string>
+    <string name="shizuku_browser_failed_title">Can\'t open a browser</string>
+
+    <!-- Device owner -->
+    <string name="owner_exit_first_title">Exit fake-off first</string>
+    <string name="owner_exit_first_message">Device owner cannot be removed while fake-off is active. Use an exit gesture first, then come back.</string>
+    <string name="owner_remove_title">Remove Device owner?</string>
+    <string name="owner_remove_message">This disables the lock-task enhancement and restores the status bar. Your exit gestures and other apps/data stay untouched.\n\nBasic mode and Shizuku enhancements remain available.</string>
+    <string name="owner_need_shizuku_title">Connect Shizuku first</string>
+    <string name="owner_need_shizuku_message">Setting Device owner needs Shizuku\'s shell permission. This app does not request root. Authorize Shizuku above, then come back.</string>
+    <string name="owner_enable_title">Enable Device owner lock task?</string>
+    <string name="owner_enable_message">This makes Fake Off the Device owner so it can block Home, Recents, the status bar and the power menu while fake-off is active.\n\n• No root; no data is wiped\n• Uninstalling may be blocked afterwards—tap “Remove” here first\n• Some phones refuse while system accounts exist; failure doesn\'t affect normal Shizuku enhancements\n\nEnable?</string>
+    <string name="owner_enabled_title">Device owner lock task enabled</string>
+    <string name="owner_enabled_message">From now on, entering fake-off blocks Home, Recents, the status bar and the power menu. Exiting restores the status bar.\n\nBefore uninstalling, return here and remove Device owner.</string>
+    <string name="owner_enable_failed_title">Couldn\'t enable Device owner</string>
+    <string name="owner_enable_failed_message">System response:\n%1$s\n\nThis version tries the standalone dpm command first and keeps cmd as fallback.\nIf the system mentions existing accounts, remove system accounts and try again. If it still says onCommand block shell, restart the phone and Shizuku, or run dpm set-device-owner from a computer via ADB.\n\nShizuku enhancements still work without Device owner.</string>
+    <string name="owner_removed_snack">Device owner removed; status bar and lock task restrictions restored</string>
+    <string name="owner_remove_failed_title">Remove failed</string>
+    <string name="owner_remove_failed_message">The system did not let the app remove Device owner. Make sure fake-off is inactive, then restart the app and try again. If it still fails, check Device admin apps in system settings or use ADB from a computer.</string>
+
+    <!-- Exit reasons and notifications -->
+    <string name="unlocked_toast">Fake-off ended · %1$s</string>
+    <string name="exit_tap">quick taps on the black screen</string>
+    <string name="exit_volume_up">holding Volume Up</string>
+    <string name="exit_volume_down">holding Volume Down</string>
+    <string name="exit_volume_both">holding both volume keys</string>
+    <string name="exit_charging">power connected</string>
+    <string name="exit_service_stopped">background service ended</string>
+    <string name="exit_start_failed">start failed and recovered automatically</string>
+    <string name="exit_unknown">exited</string>
+    <string name="guard_channel_name">Fake-off status (silent)</string>
+    <string name="guard_channel_desc">Shown only while fake-off is active. No sound or vibration.</string>
+    <string name="guard_notification_title">Fake Off is running</string>
+    <string name="guard_notification_text">Keeping the blackout on; the guard service is active</string>
+
+    <!-- Shizuku technical errors -->
+    <string name="shizuku_err_not_ready">Shizuku is not connected or not authorized</string>
+    <string name="shizuku_err_process">Could not create a Shizuku process</string>
+    <string name="shizuku_err_exec">Shizuku execution failed: %1$s: %2$s</string>
+    <string name="shizuku_err_timeout">Command timed out</string>
+    <string name="shizuku_result_already_owner">Already Device owner</string>
+    <string name="shizuku_result_owner_set">Device owner is enabled</string>
+    <string name="shizuku_attempts_header">Commands tried:\n%1$s</string>
+</resources>
